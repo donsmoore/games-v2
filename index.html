@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Park Flyers</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app" role="application" aria-label="Procedural park for toy plane"></div>
+    <section id="hud" aria-live="polite">
+      <div class="hud-header">
+        <h1>Park Flyers</h1>
+        <div class="stats">
+          <div>SPD <span id="speedValue">0</span></div>
+          <div>ALT <span id="altitudeValue">0</span></div>
+        </div>
+      </div>
+      <ul class="control-list">
+        <li><span>Throttle</span><strong>Arrow ↑ / ↓</strong></li>
+        <li><span>Pitch</span><strong>W / S</strong></li>
+        <li><span>Yaw</span><strong>Arrow ← / →</strong></li>
+        <li><span>Roll trim</span><strong>A / D</strong></li>
+        <li><span>Reset</span><strong>R</strong></li>
+      </ul>
+    </section>
+    <canvas id="minimap" aria-label="Park overview"></canvas>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+

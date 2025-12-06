@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "version": 4.7,
+    "type": "Object",
+    "generator": "Object3D.toJSON"
+  },
+  "geometries": [
+    {
+      "uuid": "c4425310-300c-4792-a540-3af138eee37f",
+      "type": "CylinderGeometry",
+      "radiusTop": 0.7,
+      "radiusBottom": 0.9,
+      "height": 7,
+      "radialSegments": 20,
+      "heightSegments": 1,
+      "openEnded": false,
+      "thetaStart": 0,
+      "thetaLength": 6.283185307179586
+    },
+    {
+      "uuid": "478279b3-1550-4d05-b665-094df6b0df33",
+      "type": "ConeGeometry",
+      "radius": 1.1,
+      "height": 2,
+      "radialSegments": 20,
+      "heightSegments": 1,
+      "openEnded": false,
+      "thetaStart": 0,
+      "thetaLength": 6.283185307179586
+    },
+    {
+      "uuid": "ce020cd2-d09f-4903-8bec-90b793f3967d",
+      "type": "BoxGeometry",
+      "width": 8,
+      "height": 0.2,
+      "depth": 1.6,
+      "widthSegments": 1,
+      "heightSegments": 1,
+      "depthSegments": 1
+    },
+    {
+      "uuid": "3844b69e-fca3-4125-8183-961b399b62a3",
+      "type": "BoxGeometry",
+      "width": 3,
+      "height": 0.2,
+      "depth": 0.9,
+      "widthSegments": 1,
+      "heightSegments": 1,
+      "depthSegments": 1
+    },
+    {
+      "uuid": "a59ee659-a782-450d-838a-7415ba1ff3c5",
+      "type": "BoxGeometry",
+      "width": 0.2,
+      "height": 1.8,
+      "depth": 1,
+      "widthSegments": 1,
+      "heightSegments": 1,
+      "depthSegments": 1
+    },
+    {
+      "uuid": "7917ad9a-682b-40e8-b27a-cb2b7867b97f",
+      "type": "BoxGeometry",
+      "width": 0.12,
+      "height": 2.6,
+      "depth": 0.2,
+      "widthSegments": 1,
+      "heightSegments": 1,
+      "depthSegments": 1
+    }
+  ],
+  "materials": [
+    {
+      "uuid": "f062f15b-17c3-4bc9-901e-e89a041ea251",
+      "type": "MeshStandardMaterial",
+      "color": 16774108,
+      "roughness": 0.45,
+      "metalness": 0.2,
+      "emissive": 0,
+      "envMapRotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "envMapIntensity": 1,
+      "blendColor": 0
+    },
+    {
+      "uuid": "76533170-3402-4f3b-91dd-bee2adabcc0f",
+      "type": "MeshStandardMaterial",
+      "color": 16747610,
+      "roughness": 0.4,
+      "metalness": 0.1,
+      "emissive": 0,
+      "envMapRotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "envMapIntensity": 1,
+      "blendColor": 0
+    },
+    {
+      "uuid": "d8355501-3f1c-4311-99c8-157d9e83dfa3",
+      "type": "MeshStandardMaterial",
+      "color": 2574968,
+      "roughness": 0.3,
+      "metalness": 0.2,
+      "emissive": 0,
+      "envMapRotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "envMapIntensity": 1,
+      "blendColor": 0
+    },
+    {
+      "uuid": "b5c8950e-6a10-4944-9c0d-46a43bfffd7d",
+      "type": "MeshStandardMaterial",
+      "color": 1118481,
+      "roughness": 1,
+      "metalness": 0,
+      "emissive": 0,
+      "envMapRotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "envMapIntensity": 1,
+      "blendColor": 0
+    }
+  ],
+  "object": {
+    "uuid": "3a9e49c3-91f2-4828-8628-d9e8b38ab99a",
+    "type": "Group",
+    "layers": 1,
+    "matrix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "children": [
+      {
+        "uuid": "2023501e-d291-4188-b509-212c2f82bdbc",
+        "type": "Mesh",
+        "castShadow": true,
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "c4425310-300c-4792-a540-3af138eee37f",
+        "material": "f062f15b-17c3-4bc9-901e-e89a041ea251"
+      },
+      {
+        "uuid": "50484a56-3f5e-4e7a-bfa7-748c9ff3f439",
+        "type": "Mesh",
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "478279b3-1550-4d05-b665-094df6b0df33",
+        "material": "76533170-3402-4f3b-91dd-bee2adabcc0f"
+      },
+      {
+        "uuid": "55b7c560-e6f6-446e-925f-2cc7d7630b45",
+        "type": "Mesh",
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "ce020cd2-d09f-4903-8bec-90b793f3967d",
+        "material": "d8355501-3f1c-4311-99c8-157d9e83dfa3"
+      },
+      {
+        "uuid": "8500c5fb-8bc3-409e-927c-360c2b476407",
+        "type": "Mesh",
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "3844b69e-fca3-4125-8183-961b399b62a3",
+        "material": "d8355501-3f1c-4311-99c8-157d9e83dfa3"
+      },
+      {
+        "uuid": "8bb91f57-cc80-4362-a8f1-fce18a1a7fc6",
+        "type": "Mesh",
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "a59ee659-a782-450d-838a-7415ba1ff3c5",
+        "material": "76533170-3402-4f3b-91dd-bee2adabcc0f"
+      },
+      {
+        "uuid": "040ac0db-1964-4faa-9e82-707e7499f56e",
+        "type": "Mesh",
+        "layers": 1,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "geometry": "7917ad9a-682b-40e8-b27a-cb2b7867b97f",
+        "material": "b5c8950e-6a10-4944-9c0d-46a43bfffd7d"
+      }
+    ]
+  }
+}
